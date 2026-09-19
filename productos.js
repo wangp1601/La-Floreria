@@ -165,19 +165,19 @@ export const productos = [
     etiqueta: '',
   },
   {
-    nombre: 'Bouquet de 10 girasoles',
-    precio: '$70',
+    nombre: 'Bouquet de 20 girasoles',
+    precio: '$80',
     detalle:
-      '10 imponentes girasoles acompañados de delicado follaje, envueltos ' +
+      '20 imponentes girasoles acompañados de delicado follaje, envueltos ' +
       'en papel premium. Un arreglo majestuoso, voluminoso y lleno de luz, ' +
       'diseñado para dejar una impresión imborrable. El chocolate que ' +
       'aparece en la foto no está incluido.',
-    foto: 'bouquet-10-girasoles.jpg',
+    foto: 'bouquet-20-girasoles.jpg',
     etiqueta: '',
   },
   {
     nombre: 'Bouquet Corazón amarillo',
-    precio: '$120',
+    precio: '$90',
     detalle:
       'Un espectacular arreglo en forma de corazón con rosas amarillas. En ' +
       'su interior, una hermosa cama de delicado follaje hace resaltar tres ' +
