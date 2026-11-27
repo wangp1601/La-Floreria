@@ -84,6 +84,26 @@ export const cestas = [
     foto: 'cesta-04.jpg',
     nota: '',
   },
+  {
+    numero: '05',
+    nombre: 'Gran Reserva',
+    precio: '$160',
+    incluye: [
+      'Botella de whisky Buchanan\'s DeLuxe',
+      'Panettone de frutas',
+      'Turrón edición especial',
+      'Galletas navideñas: árbol, casita y lata surtida',
+      'Nutella & Go con palitos',
+      'Pirulín de chocolate y avellana',
+      'KitKat',
+      'Aceitunas',
+      'Tarjeta Merry Christmas',
+      'Follaje navideño natural, piñas de pino y bayas rojas',
+      'Cajón de madera Feliz Navidad con lazo verde',
+    ],
+    foto: 'cesta-05.jpg',
+    nota: '',
+  },
 ];
 
 /** Datos de contacto y textos de la tienda. */
