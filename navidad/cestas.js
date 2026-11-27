@@ -49,6 +49,23 @@ export const cestas = [
     foto: 'cesta-02.jpg',
     nota: '',
   },
+  {
+    numero: '03',
+    nombre: 'Cajón Navideño',
+    precio: '$110',
+    incluye: [
+      'Globo Feliz Navidad',
+      'Santa de peluche',
+      'Chocolates Noel',
+      'Galletas navideñas en casita',
+      'Caja de dulces en forma de árbol',
+      'Bastones de caramelo',
+      'Follaje navideño natural',
+      'Cajón de madera con lazo',
+    ],
+    foto: 'cesta-03.jpg',
+    nota: '',
+  },
 ];
 
 /** Datos de contacto y textos de la tienda. */
