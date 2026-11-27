@@ -31,6 +31,24 @@ export const cestas = [
     foto: 'cesta-01.jpg',
     nota: '',
   },
+  {
+    numero: '02',
+    nombre: 'Nochebuena',
+    precio: '$120',
+    incluye: [
+      'Botella de ponche crema',
+      'Panettone de frutas',
+      'Turrón duro de maní',
+      'Caja de galletas navideñas',
+      'Chocolate navideño',
+      'Pasitas',
+      'Bastón de caramelo',
+      'Follaje navideño natural, piñas de pino y lazos',
+      'Cesta de mimbre',
+    ],
+    foto: 'cesta-02.jpg',
+    nota: '',
+  },
 ];
 
 /** Datos de contacto y textos de la tienda. */
