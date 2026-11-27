@@ -10,6 +10,21 @@ septiembre.
 Es un sitio estático: solo HTML, CSS y JavaScript. No hace falta instalar
 nada para trabajar con él.
 
+## Dos catálogos
+
+| Página | Ruta | Qué es |
+| --- | --- | --- |
+| Flores | `/` | Colección Flores Amarillas |
+| Navidad | `/navidad/` | Cestas Navideñas, con su propio link para compartir |
+
+Cada una tiene sus propios archivos y su propio estilo; se enlazan entre sí
+desde la cabecera y el pie. La carpeta `navidad/` repite la misma estructura
+que la raíz: `index.html`, `estilos.css`, `catalogo.js`, `img/` y el archivo de
+contenido, que allí se llama `cestas.js`.
+
+Para ver el catálogo de Navidad en un solo archivo:
+`node herramientas/pagina-unica.mjs navidad`.
+
 ## Los archivos
 
 | Archivo | Para qué sirve |

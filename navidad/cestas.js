@@ -1,0 +1,58 @@
+/**
+ * Cestas Navideñas de La Florería Lechería.
+ *
+ * Esto es lo único que hay que tocar para actualizar el catálogo de Navidad.
+ * Cada cesta es un bloque entre llaves { } separado por una coma.
+ *
+ *   numero   El número de la cesta, como se ve en el sello: '01', '02'...
+ *   nombre   Título de la cesta.
+ *   precio   Texto libre: '$75', 'Desde $50'... (en la tarjeta se lee "REF.")
+ *   incluye  Lista de lo que trae. Cada renglón entre comillas y con coma.
+ *   foto     Nombre del archivo dentro de la carpeta navidad/img/.
+ *   nota     Línea opcional debajo de la lista (aclaratorias, variaciones).
+ *
+ * Para quitar una cesta del catálogo basta con borrar su bloque.
+ */
+export const cestas = [
+  {
+    numero: '01',
+    nombre: 'Dulce Noel',
+    precio: '$75',
+    incluye: [
+      'Botella mini de vino',
+      'Pirulin Bites de chocolate y avellana',
+      'KitKat',
+      'Noel de chocolate',
+      'Bastón de caramelo',
+      'Chocolates surtidos',
+      'Follaje navideño natural y piña de pino',
+      'Caja decorada de la casa',
+    ],
+    foto: 'cesta-01.jpg',
+    nota: '',
+  },
+];
+
+/** Datos de contacto y textos de la tienda. */
+export const tienda = {
+  telefonoWhatsapp: '584148025286',
+  ciudad: 'Lechería',
+  instagram: 'lafloreria_lecheria',
+};
+
+/** Preguntas frecuentes de la temporada. */
+export const preguntas = [
+  {
+    pregunta: '¿Qué medios de pago aceptan?',
+    respuesta: 'Transferencia, pago móvil, efectivo, Zelle, Binance y punto de venta.',
+  },
+  {
+    pregunta: '¿Puedo cambiar un producto?',
+    respuesta:
+      'Sí. Armamos la cesta según lo que necesites; al personalizarla hay que consultar el precio.',
+  },
+  {
+    pregunta: '¿Realizan cestas en grandes cantidades?',
+    respuesta: 'Sí, tenemos planes corporativos para pedidos mayores a 12 cestas.',
+  },
+];

@@ -66,12 +66,20 @@ img {
   height: 46px;
 }
 
-.cabecera__ciudad {
-  margin: 0;
+.cabecera__enlace {
   color: var(--amarillo);
   font-size: 0.78rem;
-  letter-spacing: 0.32em;
+  letter-spacing: 0.18em;
   text-transform: uppercase;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(249, 231, 159, 0.5);
+  padding-bottom: 2px;
+}
+
+.cabecera__enlace:hover,
+.cabecera__enlace:focus-visible {
+  color: var(--blanco);
+  border-bottom-color: var(--blanco);
 }
 
 /* Damero de los aplicativos de marca, como separador. */

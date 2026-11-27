@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light" />
+    <meta name="theme-color" content="#9E2A2B" />
+    <title>Cestas Navideñas — La Florería Lechería</title>
+    <meta
+      name="description"
+      content="Cestas navideñas de La Florería, Lechería: vino, dulces, chocolates y detalles armados a mano. Personalizables y con planes corporativos. Encarga por WhatsApp."
+    />
+    <link rel="icon" type="image/png" href="../img/isotipo-rosa.png" />
+    <link rel="stylesheet" href="estilos.css" />
+  </head>
+  <body>
+    <header class="cabecera">
+      <img
+        class="cabecera__logo"
+        src="../img/logo-amarillo.png"
+        alt="La Florería"
+        width="890"
+        height="302"
+      />
+      <a class="cabecera__enlace" href="../">Ver catálogo de flores</a>
+    </header>
+
+    <div class="damero" aria-hidden="true"></div>
+
+    <section class="portada">
+      <p class="portada__antetitulo">Navidad 2026 · Lechería</p>
+      <h1 class="portada__titulo">Cestas<br />Navideñas</h1>
+      <p class="portada__texto">
+        Las mejores cestas navideñas de Lechería y todo Anzoátegui: vino,
+        dulces, chocolates y detalles armados a mano, listos para regalar. Y si
+        quieres otra combinación, la armamos contigo.
+      </p>
+      <svg class="portada__copo" viewBox="0 0 100 100" aria-hidden="true">
+        <path
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2.2"
+          stroke-linecap="round"
+          d="M50 50L92.0 50.0M68.9 50.0L78.4 57.4M68.9 50.0L78.4 42.6M80.2 50.0L87.3 55.5M80.2 50.0L87.3 44.5M50 50L71.0 86.4M59.5 66.4L57.8 78.3M59.5 66.4L70.6 70.9M65.1 76.2L63.9 85.1M65.1 76.2L73.5 79.6M50 50L29.0 86.4M40.6 66.4L29.4 70.9M40.6 66.4L42.2 78.3M34.9 76.2L26.5 79.6M34.9 76.2L36.1 85.1M50 50L8.0 50.0M31.1 50.0L21.6 42.6M31.1 50.0L21.6 57.4M19.8 50.0L12.7 44.5M19.8 50.0L12.7 55.5M50 50L29.0 13.6M40.5 33.6L42.2 21.7M40.5 33.6L29.4 29.1M34.9 23.8L36.1 14.9M34.9 23.8L26.5 20.4M50 50L71.0 13.6M59.5 33.6L70.6 29.1M59.5 33.6L57.8 21.7M65.1 23.8L73.5 20.4M65.1 23.8L63.9 14.9"
+        />
+      </svg>
+    </section>
+
+    <section class="escenario" aria-label="Cestas en carrusel">
+      <h2 class="escenario__titulo">Nuestras cestas</h2>
+
+      <div class="coverflow" id="coverflow">
+        <div class="coverflow__pista" id="pista"></div>
+        <button class="flecha flecha--izq" id="anterior" type="button" aria-label="Cesta anterior">
+          <span aria-hidden="true">‹</span>
+        </button>
+        <button class="flecha flecha--der" id="siguiente" type="button" aria-label="Cesta siguiente">
+          <span aria-hidden="true">›</span>
+        </button>
+      </div>
+
+      <div class="ficha" id="ficha" aria-live="polite">
+        <p class="ficha__contador" id="contador"></p>
+        <h3 class="ficha__nombre" id="fichaNombre"></h3>
+        <div class="ficha__incluye" id="fichaIncluye"></div>
+        <p class="ficha__precio">
+          <span class="precio__monto" id="fichaPrecio"></span>
+          <span class="precio__nota">Ref.</span>
+        </p>
+        <a
+          class="boton boton--dorado"
+          id="fichaBoton"
+          href="https://api.whatsapp.com/send/?phone=584148025286&amp;text&amp;type=phone_number&amp;app_absent=0"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Encargar cesta</a
+        >
+      </div>
+
+      <div class="puntos" id="puntos" aria-label="Ir a una cesta"></div>
+    </section>
+
+    <div class="damero" aria-hidden="true"></div>
+
+    <section class="listado" aria-label="Todas las cestas">
+      <h2 class="listado__titulo">Todas las cestas</h2>
+      <p class="listado__texto">Toca una foto para verla en grande.</p>
+      <div class="listado__grid" id="grid"></div>
+    </section>
+
+    <section class="aparte">
+      <div class="aparte__caja">
+        <h2 class="aparte__titulo">A tu manera</h2>
+        <p class="aparte__texto">
+          Todas las cestas se pueden personalizar: cambiamos, quitamos o
+          agregamos productos según lo que quieras regalar. Al personalizarla,
+          el precio se consulta.
+        </p>
+      </div>
+      <div class="aparte__caja">
+        <h2 class="aparte__titulo">Cestas corporativas</h2>
+        <p class="aparte__texto">
+          Para empresas personalizamos las cestas con una tarjeta corporativa
+          especial, y ofrecemos precios especiales por cantidades grandes.
+          Tenemos planes corporativos para pedidos mayores a 12 cestas.
+        </p>
+        <a
+          class="boton boton--dorado"
+          id="whatsappCorporativo"
+          href="https://api.whatsapp.com/send/?phone=584148025286&amp;text&amp;type=phone_number&amp;app_absent=0"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Cotizar pedido corporativo</a
+        >
+      </div>
+    </section>
+
+    <section class="faq" aria-label="Preguntas frecuentes">
+      <h2 class="faq__titulo">Preguntas frecuentes</h2>
+      <div class="faq__lista" id="faq"></div>
+    </section>
+
+    <section class="cierre">
+      <h2 class="cierre__titulo">¿Lista para encargar?</h2>
+      <p class="cierre__texto">
+        Escríbenos y coordinamos tu cesta, la dedicatoria y la entrega.
+      </p>
+      <p class="cierre__servicio">Contamos con delivery &amp; pick up 📲🛵</p>
+      <a
+        class="boton boton--dorado"
+        id="whatsappGeneral"
+        href="https://api.whatsapp.com/send/?phone=584148025286&amp;text&amp;type=phone_number&amp;app_absent=0"
+        target="_blank"
+        rel="noopener noreferrer"
+        >Hablar por WhatsApp</a
+      >
+    </section>
+
+    <footer class="pie">
+      <img
+        class="pie__logo"
+        src="../img/logo-rosa.png"
+        alt="La Florería"
+        width="890"
+        height="302"
+      />
+      <p class="pie__direccion">
+        Av. principal de Lechería, Mini Centro Comercial Marite, piso 1,
+        local 4-5, frente a Papa John's, Lechería.
+      </p>
+      <a
+        class="pie__mapa"
+        href="https://acortar.link/l5Fzfz"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <svg class="pie__pin" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true">
+          <path
+            fill="currentColor"
+            d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"
+          />
+        </svg>
+        Cómo llegar en Google Maps
+      </a>
+      <p class="pie__nota">
+        Pedidos y entregas por WhatsApp ·
+        <a class="pie__telefono" href="tel:+584148025286">+58 414-8025286</a>
+      </p>
+      <p class="pie__nota"><a class="pie__telefono" href="../">Ver el catálogo de flores</a></p>
+    </footer>
+
+    <script type="module" src="catalogo.js"></script>
+  </body>
+</html>
