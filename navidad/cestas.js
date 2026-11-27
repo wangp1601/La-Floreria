@@ -104,6 +104,23 @@ export const cestas = [
     foto: 'cesta-05.jpg',
     nota: '',
   },
+  {
+    numero: '06',
+    nombre: 'Detalle de Noel',
+    precio: '$80',
+    incluye: [
+      'Botella de ponche crema',
+      'Ferrero Rocher',
+      'Galletas de mantequilla en caja de árbol',
+      'Lata de galletas',
+      'Pasitas',
+      'Bastones de caramelo',
+      'Follaje navideño natural, piñas de pino y bayas rojas',
+      'Cajón blanco con lazo vino',
+    ],
+    foto: 'cesta-06.jpg',
+    nota: '',
+  },
 ];
 
 /** Datos de contacto y textos de la tienda. */
