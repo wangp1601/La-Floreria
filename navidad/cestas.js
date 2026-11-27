@@ -66,6 +66,24 @@ export const cestas = [
     foto: 'cesta-03.jpg',
     nota: '',
   },
+  {
+    numero: '04',
+    nombre: 'Bandeja Dulce',
+    precio: '$110',
+    incluye: [
+      'Botella mini de vino',
+      'Galletas navideñas Noel',
+      'Nutella',
+      'Gayetas surtidas',
+      'Muñeco de nieve',
+      'Pasitas',
+      'Bastones de caramelo',
+      'Follaje navideño natural y piñas de pino',
+      'Bandeja con lazo verde',
+    ],
+    foto: 'cesta-04.jpg',
+    nota: '',
+  },
 ];
 
 /** Datos de contacto y textos de la tienda. */
