@@ -121,6 +121,32 @@ export const cestas = [
     foto: 'cesta-06.jpg',
     nota: '',
   },
+  {
+    numero: '07',
+    nombre: 'Despensa Navideña',
+    precio: '$180',
+    incluye: [
+      'Jamón ahumado',
+      'Harina de maíz precocida',
+      'Arroz',
+      'Pasta',
+      'Aceite vegetal',
+      'Café molido',
+      'Mayonesa y salsa de tomate',
+      'Atún en lata',
+      'Refresco',
+      'Pringles',
+      'Lata de galletas Oreo',
+      'Galletas navideñas y gayetas',
+      'Turrón edición especial',
+      'Chocolate navideño',
+      'Pasitas',
+      'Muñeco de nieve y bastones de caramelo',
+      'Cajón de madera con lazo Merry Christmas',
+    ],
+    foto: 'cesta-07.jpg',
+    nota: '',
+  },
 ];
 
 /** Datos de contacto y textos de la tienda. */
