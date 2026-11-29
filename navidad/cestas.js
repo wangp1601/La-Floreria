@@ -173,6 +173,25 @@ export const cestas = [
     foto: 'cesta-08.jpg',
     nota: '',
   },
+  {
+    numero: '09',
+    nombre: 'Santa Teresa',
+    precio: '$120',
+    incluye: [
+      'Botella de ron Santa Teresa Linaje',
+      'Panettone de frutas',
+      'Galletas de mantequilla en caja de árbol',
+      'Lata de galletas surtidas',
+      'Chocolates',
+      'Pasitas',
+      'Bastones de caramelo',
+      'Muñeco de nieve',
+      'Follaje navideño natural y piñas de pino',
+      'Cesta de mimbre',
+    ],
+    foto: 'cesta-09.jpg',
+    nota: '',
+  },
 ];
 
 /** Datos de contacto y textos de la tienda. */
