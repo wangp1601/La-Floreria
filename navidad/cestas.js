@@ -147,6 +147,32 @@ export const cestas = [
     foto: 'cesta-07.jpg',
     nota: '',
   },
+  {
+    numero: '08',
+    nombre: 'Gran Banquete',
+    precio: '$180',
+    incluye: [
+      'Jamón ahumado',
+      'Nutella',
+      'Ferrero Rocher',
+      'Refresco',
+      'Pringles',
+      'Aceite vegetal',
+      'Café',
+      'Mayonesa',
+      'Galletas de mantequilla en caja de árbol',
+      'Galletas navideñas en caja de pesebre',
+      'Paquete de galletas navideñas',
+      'Lata de galletas surtidas',
+      'Chocolate navideño',
+      'Bolsa de dulces Navidad Mágica',
+      'Pasitas',
+      'Bastones de caramelo',
+      'Cajón de madera con lazo Merry Christmas',
+    ],
+    foto: 'cesta-08.jpg',
+    nota: '',
+  },
 ];
 
 /** Datos de contacto y textos de la tienda. */
