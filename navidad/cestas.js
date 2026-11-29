@@ -45,28 +45,11 @@ export const cestas = [
       'Follaje navideño natural, piñas de pino y bayas rojas',
       'Cajón blanco con lazo vino',
     ],
-    foto: 'cesta-06.jpg',
-    nota: '',
-  },
-  {
-    numero: '03',
-    nombre: 'Detalle de Noel II',
-    precio: '$80',
-    incluye: [
-      'Botella de ponche crema',
-      'Ferrero Rocher',
-      'Galletas de mantequilla en caja de árbol',
-      'Lata de galletas',
-      'Pasitas',
-      'Bastones de caramelo',
-      'Follaje navideño natural, piñas de pino y bayas rojas',
-      'Cajón blanco con lazo vino',
-    ],
     foto: 'cesta-10.jpg',
     nota: '',
   },
   {
-    numero: '04',
+    numero: '03',
     nombre: 'Cajón Navideño',
     precio: '$110',
     incluye: [
@@ -83,7 +66,7 @@ export const cestas = [
     nota: '',
   },
   {
-    numero: '05',
+    numero: '04',
     nombre: 'Bandeja Dulce',
     precio: '$110',
     incluye: [
@@ -101,7 +84,7 @@ export const cestas = [
     nota: '',
   },
   {
-    numero: '06',
+    numero: '05',
     nombre: 'Nochebuena',
     precio: '$120',
     incluye: [
@@ -119,7 +102,7 @@ export const cestas = [
     nota: '',
   },
   {
-    numero: '07',
+    numero: '06',
     nombre: 'Santa Teresa',
     precio: '$120',
     incluye: [
@@ -138,7 +121,7 @@ export const cestas = [
     nota: '',
   },
   {
-    numero: '08',
+    numero: '07',
     nombre: 'Gran Reserva',
     precio: '$160',
     incluye: [
@@ -158,7 +141,7 @@ export const cestas = [
     nota: '',
   },
   {
-    numero: '09',
+    numero: '08',
     nombre: 'Despensa Navideña',
     precio: '$180',
     incluye: [
@@ -184,7 +167,7 @@ export const cestas = [
     nota: '',
   },
   {
-    numero: '10',
+    numero: '09',
     nombre: 'Gran Banquete',
     precio: '$180',
     incluye: [
@@ -207,6 +190,29 @@ export const cestas = [
       'Cajón de madera con lazo Merry Christmas',
     ],
     foto: 'cesta-08.jpg',
+    nota: '',
+  },
+  {
+    numero: '10',
+    nombre: 'Brindis de Navidad',
+    precio: '$180',
+    incluye: [
+      'Botella de vino tinto',
+      'Whisky Old Parr',
+      'Ferrero Rocher',
+      'Nutella',
+      'Pirulín de chocolate y avellana',
+      'Aceitunas verdes rellenas',
+      'Café molido',
+      'Turrón',
+      'Galletas navideñas en lata y en caja de casita',
+      'Panettone',
+      'Bastones de caramelo',
+      'Tarjeta Merry Christmas',
+      'Follaje navideño natural y piñas de pino',
+      'Cesta de mimbre',
+    ],
+    foto: 'cesta-11.jpg',
     nota: '',
   },
 ];
